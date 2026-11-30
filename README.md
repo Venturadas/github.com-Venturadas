@@ -35,12 +35,11 @@
  
 ## 🚀 Projetos em destaque
  
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| **[NuvLink]((https://nuvemmeet.vercel.app/))** | Protótipo acadêmico de plataforma de agendamentos online, com pagamento integrado | Next.js, TypeScript, Supabase, API do Mercado Pago |
-| **[MSV Contabilidade]((https://contabilidademsv.com.br/))** | Site institucional para um escritório de contabilidade | HTML, CSS, JavaScript |
-| **[Roleta Russa](https://github.com/Venturadas/roleta-russa)** | Jogo simples para praticar lógica e manipulação do DOM em JavaScript | HTML, CSS, JavaScript |
- 
+| Projeto | Descrição | Tecnologias | Links |
+|---|---|---|---|
+| **NuvLink** | Plataforma de agendamentos online: clientes encontram empresas e marcam horários, e os negócios organizam a agenda pelo próprio link. Protótipo acadêmico com pagamento integrado | Next.js, TypeScript, Supabase, API do Mercado Pago | [🌐 Site](https://nuvemmeet.vercel.app/) · [💻 Código](https://github.com/Venturadas/NOME-DO-REPO) |
+| **MSV Contabilidade** | Site institucional de um escritório de contabilidade em Santos, com simulador de orçamento que envia o pedido pelo WhatsApp | HTML, CSS, JavaScript | [🌐 Site](https://contabilidademsv.com.br/) · [💻 Código](REPO PRIVADO) |
+| **Roleta Russa** | Jogo simples para praticar lógica e manipulação do DOM em JavaScript | HTML, CSS, JavaScript | [💻 Código](https://github.com/Venturadas/roleta-russa) |
 ## 📫 Contato
  
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/richardventura._)
