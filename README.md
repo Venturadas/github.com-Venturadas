@@ -37,8 +37,8 @@
  
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| **[NuvLink]([https://github.com/Venturadas/NOME-DO-REPO](https://nuvemmeet.vercel.app/))** | Protótipo acadêmico de plataforma de agendamentos online, com pagamento integrado | Next.js, TypeScript, Supabase, API do Mercado Pago |
-| **[MSV Contabilidade]([https://github.com/Venturadas/NOME-DO-REPO](https://contabilidademsv.com.br/))** | Site institucional para um escritório de contabilidade | HTML, CSS, JavaScript |
+| **[NuvLink]((https://nuvemmeet.vercel.app/))** | Protótipo acadêmico de plataforma de agendamentos online, com pagamento integrado | Next.js, TypeScript, Supabase, API do Mercado Pago |
+| **[MSV Contabilidade]((https://contabilidademsv.com.br/))** | Site institucional para um escritório de contabilidade | HTML, CSS, JavaScript |
 | **[Roleta Russa](https://github.com/Venturadas/roleta-russa)** | Jogo simples para praticar lógica e manipulação do DOM em JavaScript | HTML, CSS, JavaScript |
  
 ## 📫 Contato
