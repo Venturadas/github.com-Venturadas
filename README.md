@@ -13,7 +13,7 @@ Comecei pela lógica de programação em **C** e hoje meu foco é o **back-end**
   <a href="#-stack--ferramentas"><img src="./assets/btn-stack.svg" alt="Stack" height="44"></a>
   <a href="https://portfolio-richard-smoky.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfólio" height="44"></a>
   <a href="mailto:richardsamiaventura@gmail.com"><img src="./assets/btn-email.svg" alt="E-mail" height="44"></a>
-  <a href="https://www.linkedin.com/in/richard-samia-ventura"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>
+  <a href="https://www.linkedin.com/in/richard-samia-ventura-1358432a8"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>
   <a href="https://instagram.com/richardventura._"><img src="./assets/btn-instagram.svg" alt="Instagram" height="44"></a>
 </p>
 
