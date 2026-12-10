@@ -1,46 +1,57 @@
-<h1 align="center">Olá, eu sou o Richard 👋</h1>
- 
 <p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas (UNIMES) · Santos, SP<br>
-  Em busca de estágio em TI — desenvolvimento, suporte técnico ou infraestrutura
+  <img src="./assets/banner.svg" alt="olá, eu sou o richard — estudante de ADS, Java e back-end" width="100%">
 </p>
+
+## ✦ Richard Ventura
+
+**Estudante de Análise e Desenvolvimento de Sistemas (UNIMES) · Desenvolvedor Back-End em formação, com foco em Java**
+
+Comecei pela lógica de programação em **C** e hoje meu foco é o **back-end**: crio **APIs REST com Java e Spring Boot** conectadas a banco de dados. Também estudo **segurança da informação**, área em que quero me especializar, usando **Linux e Bash** no dia a dia. Estou em busca da minha primeira oportunidade de **estágio em TI** (Santos/SP, presencial, híbrido ou remoto).
+
+<p>
+  <a href="#-projetos-em-destaque"><img src="./assets/btn-projetos.svg" alt="Projetos" height="44"></a>
+  <a href="#-stack--ferramentas"><img src="./assets/btn-stack.svg" alt="Stack" height="44"></a>
+  <a href="https://portfolio-richard-smoky.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfólio" height="44"></a>
+  <a href="mailto:richardsamiaventura@gmail.com"><img src="./assets/btn-email.svg" alt="E-mail" height="44"></a>
+  <a href="https://www.linkedin.com/in/richard-samia-ventura"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>
+  <a href="https://instagram.com/richardventura._"><img src="./assets/btn-instagram.svg" alt="Instagram" height="44"></a>
+</p>
+
 ---
- 
-## 🧑‍💻 Sobre mim
- 
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na UNIMES
-- 💡 Comecei a entender **lógica de programação com a linguagem C**, que é a base de tudo que estudo hoje
-- 🌱 Aprendendo **Front & Back end**, com foco em fortalecer a base de lógica e estruturas de código
-- 🐧 Estudando **Linux e Bash** na prática
-- 🔐 Meu objetivo de longo prazo é trabalhar com **cibersegurança**
-- 📚 Estudando agora: **Python**, **Java**, **APIs e JSON**
-## 🛠️ Tecnologias
- 
-**Linguagens e web**
- 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
- 
-**Ferramentas e ambiente**
- 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
- 
-## 🚀 Projetos em destaque
- 
-| Projeto | Descrição | Tecnologias | Links |
-|---|---|---|---|
-| **NuvLink** | Plataforma de agendamentos online: clientes encontram empresas e marcam horários, e os negócios organizam a agenda pelo próprio link. Protótipo acadêmico com pagamento integrado | Next.js, TypeScript, Supabase, API do Mercado Pago | [🌐 Site](https://nuvemmeet.vercel.app/) · [💻 Código](https://github.com/Venturadas/NOME-DO-REPO) |
-| **MSV Contabilidade** | Site institucional de um escritório de contabilidade em Santos, com simulador de orçamento que envia o pedido pelo WhatsApp | HTML, CSS, JavaScript | [🌐 Site](https://contabilidademsv.com.br/) · [💻 Código](REPO PRIVADO) |
-| **Roleta Russa** | Jogo simples para praticar lógica e manipulação do DOM em JavaScript | HTML, CSS, JavaScript | [💻 Código](https://github.com/Venturadas/roleta-russa) |
-## 📫 Contato
- 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/richardventura._)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:richardsamiaventura@gmail.com)
+
+## ✦ Stack & Ferramentas
+
+<img src="./assets/stack.svg" alt="Stack.java: Java, Spring Boot, C, Python, TypeScript, PHP, SQL, PostgreSQL, Supabase, HTML, CSS, JavaScript, Next.js, Linux, Bash, Git, Vercel" width="100%">
+
+<p>
+  <img src="https://img.shields.io/badge/Java-1a110b?style=for-the-badge&logo=openjdk&logoColor=f89820" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-1a110b?style=for-the-badge&logo=springboot&logoColor=f89820" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/C-1a110b?style=for-the-badge&logo=c&logoColor=f89820" alt="C">
+  <img src="https://img.shields.io/badge/Python-1a110b?style=for-the-badge&logo=python&logoColor=f89820" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-1a110b?style=for-the-badge&logo=typescript&logoColor=f89820" alt="TypeScript">
+  <img src="https://img.shields.io/badge/PHP-1a110b?style=for-the-badge&logo=php&logoColor=f89820" alt="PHP">
+  <img src="https://img.shields.io/badge/SQL-1a110b?style=for-the-badge&logo=postgresql&logoColor=f89820" alt="SQL">
+  <img src="https://img.shields.io/badge/Linux-1a110b?style=for-the-badge&logo=linux&logoColor=f89820" alt="Linux">
+  <img src="https://img.shields.io/badge/Bash-1a110b?style=for-the-badge&logo=gnubash&logoColor=f89820" alt="Bash">
+  <img src="https://img.shields.io/badge/Git-1a110b?style=for-the-badge&logo=git&logoColor=f89820" alt="Git">
+  <img src="https://img.shields.io/badge/Vercel-1a110b?style=for-the-badge&logo=vercel&logoColor=f89820" alt="Vercel">
+</p>
+
+---
+
+## ✦ Projetos em destaque
+
+<p>
+  <a href="https://github.com/Venturadas/MyMeet"><img src="./assets/proj-nuvlink.svg" alt="NuvLink — agendamento online (protótipo acadêmico)" width="49%"></a>
+  <a href="https://github.com/Venturadas/matriz-log"><img src="./assets/proj-caminhoes.svg" alt="Painel de Caminhões — API REST em Java e Spring Boot" width="49%"></a>
+  <a href="https://portfolio-richard-smoky.vercel.app/#projetos"><img src="./assets/proj-gastos.svg" alt="Controle de Gastos — API REST em Java" width="49%"></a>
+  <a href="https://one-impermeabilizacao.vercel.app"><img src="./assets/proj-one.svg" alt="One Impermeabilização — site institucional" width="49%"></a>
+</p>
+
+> Clique em um card para abrir o código ou o site. Mais detalhes de cada projeto no meu [portfólio](https://portfolio-richard-smoky.vercel.app/#projetos).
+
+---
+
+<p align="center">
+  <code>while (aprendendo) { cafe++; codigo++; }</code>
+</p>
